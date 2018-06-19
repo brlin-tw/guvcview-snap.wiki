@@ -3,6 +3,7 @@
 * [PTT #Linux](https://www.ptt.cc/bbs/Linux/M.1529405273.A.C60.html)
 * [Ubuntu Forums](https://ubuntuforums.org/showthread.php?t=2394624)
 * [Snapcraft Forums](https://forum.snapcraft.io/t/guvcview-a-simple-v4l2-full-featured-video-grabber/6005)
+* [Ubuntu 正體中文站](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=107694)
 
 ## English ##
 After weeks of development and testing, I am thrilled to announce that the packaging work of the GTK+ UVC Viewer(a.k.a. Guvcview) has finally done.

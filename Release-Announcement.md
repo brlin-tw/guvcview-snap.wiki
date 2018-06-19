@@ -29,7 +29,7 @@ sudo snap connect guvcview-brlin:removable-media
 請參閱本專案的議題追蹤系統：  
 https://github.com/Lin-Buo-Ren/guvcview-snap/issues
 
-或是到 Snapcraft 論壇的 snap 主題類別中建檔新主題
+或是到 Snapcraft 論壇的 snap 主題類別中建檔新主題  
 https://forum.snapcraft.io
 
 ### 加入 Snapcrafters ###

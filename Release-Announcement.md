@@ -22,7 +22,7 @@ sudo snap connect guvcview-brlin:removable-media
 ### 相關連結 ###
 * 打包食譜來源碼  
   https://github.com/Lin-Buo-Ren/guvcview-snap
-* 上游專案
+* 上游專案  
   https://sourceforge.net/projects/guvcview
 
 ### 支援 ###

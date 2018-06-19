@@ -75,5 +75,5 @@ https://github.com/Lin-Buo-Ren/guvcview-snap/issues
 或是到 Snapcraft 論壇的 snap 主題類別中建檔新主題  
 https://forum.snapcraft.io
 
-### 加入 Snapcrafters ###
+### 成為 Snapcrafters 的一分子 ###
 https://forum.snapcraft.io/t/join-snapcrafters/1325

@@ -61,11 +61,11 @@ Guvcview為一套由Paulo Assis所開發的USB影像類別(USB Video Class(UVC))
 # 安裝 Snap 軟體包 #
 sudo snap install guvcview
 
-# 將 Snap 軟體連接到選用的資訊安全限縮界面 #
-## Required to enable the H264 Controls tab for cameras supporting H.264 hardware encoding ##
+# 將 Snap 軟體連接到選用的權限限縮界面 #
+## 如果要啟用支援 H.264 硬體編碼的相機需要用到的「H264控制項」界面 ##
 sudo snap connect guvcview:hardware-observe
 
-## If you want to save captured media to `/media` or `/mnt` ##
+## 如果要保存拍攝的媒體至 `/media` 或 `/mnt` ##
 sudo snap connect guvcview:removable-media
 ```
 

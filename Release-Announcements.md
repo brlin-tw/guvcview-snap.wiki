@@ -6,7 +6,7 @@
 * [Ubuntu 正體中文站](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=107694)
 
 ## English ##
-After weeks of development and testing, I am thrilled to announce that the packaging work of the GTK+ UVC Viewer(a.k.a. Guvcview) has finally done.
+After weeks of development and testing, I am thrilled to announce that the unofficial packaging work of the GTK+ UVC Viewer(a.k.a. Guvcview) has finally done.
 
 https://snapcraft.io/guvcview
 

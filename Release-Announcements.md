@@ -8,7 +8,7 @@
 ## English ##
 After weeks of development and testing, I am thrilled to announce that the packaging work of the GTK+ UVC Viewer(a.k.a. Guvcview) has finally done.
 
-https://snapcraft.io/guvcview-brlin
+https://snapcraft.io/guvcview
 
 Guveview is a USB Video Class(UVC) compatible camera viewer developed by Paulo Assis, aside from fundamental webcam application features like capturing a photo or video Guvcview also supports UVC Dynamic controls of Logitech products.
 
@@ -18,12 +18,12 @@ Although there is no progress as of now, we are working with the upstream to tra
 
 ### How to Install ###
 ```
-sudo snap install guvcview-brlin
+sudo snap install guvcview
 # Mandatory privilege access
-sudo snap connect guvcview-brlin:hardware-observe
-sudo snap connect guvcview-brlin:camera
+sudo snap connect guvcview:hardware-observe
+sudo snap connect guvcview:camera
 # Optional(Only if you want to save captured media to removable storages)
-sudo snap connect guvcview-brlin:removable-media
+sudo snap connect guvcview:removable-media
 ```
 
 ### Related Links ###
@@ -45,7 +45,7 @@ https://forum.snapcraft.io/t/join-snapcrafters/1325
 ## Taiwanese Chinese ##
 #成果發表 經過數週的開發與測試，我很高興地宣佈GTK+ UVC Viewer（即 Guvcview）的非官方Snap軟體包的打包工作已經告一段落。
 
-https://snapcraft.io/guvcview-brlin
+https://snapcraft.io/guvcview
 
 Guvcview為一套由Paulo Assis所開發的USB影像類別(USB Video Class(UVC))相容攝影機的觀看軟體，除支援各種相容Webcam的拍照、錄影等基本功能外還是少數支援Logitech產品UVC動態控制項(UVC Dynamic controls)的應用軟體。
 
@@ -55,12 +55,12 @@ Guvcview為一套由Paulo Assis所開發的USB影像類別(USB Video Class(UVC))
 
 ### 如何安裝 ###
 ```
-sudo snap install guvcview-brlin
+sudo snap install guvcview
 # 連結必要權限
-sudo snap connect guvcview-brlin:hardware-observe
-sudo snap connect guvcview-brlin:camera
+sudo snap connect guvcview:hardware-observe
+sudo snap connect guvcview:camera
 # 選用（如果你要存取可移除式儲存裝置的話）
-sudo snap connect guvcview-brlin:removable-media
+sudo snap connect guvcview:removable-media
 ```
 
 ### 相關連結 ###

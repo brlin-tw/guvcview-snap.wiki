@@ -46,7 +46,7 @@ https://forum.snapcraft.io
 https://forum.snapcraft.io/t/join-snapcrafters/1325
 
 ## Taiwanese Chinese ##
-#成果發表 經過數週的開發與測試，我很高興地宣佈GTK+ UVC Viewer（即 Guvcview）的非官方Snap軟體包的打包工作已經告一段落。
+經過數週的開發與測試，我很高興地宣佈GTK+ UVC Viewer（即 Guvcview）的非官方Snap軟體包的打包工作已經告一段落。
 
 https://snapcraft.io/guvcview
 

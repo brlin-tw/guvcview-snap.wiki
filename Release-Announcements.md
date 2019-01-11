@@ -18,11 +18,14 @@ Although there is no progress as of now, we are working with the upstream to tra
 
 ### How to Install ###
 ```
+# Install the snap package #
 sudo snap install guvcview
-# Mandatory privilege access
+
+# Connect the snap to optional security confinement interfaces #
+## Required to enable the H264 Controls tab for cameras supporting H.264 hardware encoding ##
 sudo snap connect guvcview:hardware-observe
-sudo snap connect guvcview:camera
-# Optional(Only if you want to save captured media to removable storages)
+
+## If you want to save captured media to `/media` or `/mnt` ##
 sudo snap connect guvcview:removable-media
 ```
 
@@ -55,11 +58,14 @@ Guvcview為一套由Paulo Assis所開發的USB影像類別(USB Video Class(UVC))
 
 ### 如何安裝 ###
 ```
+# 安裝 Snap 軟體包 #
 sudo snap install guvcview
-# 連結必要權限
+
+# 將 Snap 軟體連接到選用的資訊安全限縮界面 #
+## Required to enable the H264 Controls tab for cameras supporting H.264 hardware encoding ##
 sudo snap connect guvcview:hardware-observe
-sudo snap connect guvcview:camera
-# 選用（如果你要存取可移除式儲存裝置的話）
+
+## If you want to save captured media to `/media` or `/mnt` ##
 sudo snap connect guvcview:removable-media
 ```
 

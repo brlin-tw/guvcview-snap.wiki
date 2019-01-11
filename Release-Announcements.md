@@ -2,7 +2,7 @@
 * [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant/permalink/2094158587306119/)
 * [PTT #Linux](https://www.ptt.cc/bbs/Linux/M.1529405273.A.C60.html)
 * [Ubuntu Forums](https://ubuntuforums.org/showthread.php?t=2394624)
-* [Snapcraft Forums](https://forum.snapcraft.io/t/guvcview-a-simple-v4l2-full-featured-video-grabber/6005)
+* (outdated, post not editable)[Snapcraft Forums](https://forum.snapcraft.io/t/guvcview-a-simple-v4l2-full-featured-video-grabber/6005)
 * [Ubuntu 正體中文站](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=107694)
 
 ## English ##

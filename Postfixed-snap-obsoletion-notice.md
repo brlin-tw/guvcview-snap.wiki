@@ -1,5 +1,6 @@
 ## Managements
 * [Reddit](https://www.reddit.com/r/Ubuntu/comments/af5icq/the_obsoletion_of_the_guvcviewbrlin_snap/)
+* [Snapcraft Forum](https://forum.snapcraft.io/t/the-obsoletion-of-the-guvcview-brlin-snap/9404)
 
 # The obsoletion of the guvcview-brlin snap
 

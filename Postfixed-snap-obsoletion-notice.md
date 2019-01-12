@@ -1,3 +1,6 @@
+## Managements
+* [Reddit](https://www.reddit.com/r/Ubuntu/comments/af5icq/the_obsoletion_of_the_guvcviewbrlin_snap/)
+
 # The obsoletion of the guvcview-brlin snap
 
 ![%E5%9C%96%E7%89%87|690x95](upload://iL1OCG0xcoMdvW5uarSSO32L4D7.png)

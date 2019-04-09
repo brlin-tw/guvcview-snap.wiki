@@ -1,6 +1,6 @@
 ## Maintenance
-* [The Snapcraft Forum](https://forum.snapcraft.io)
-* [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
+* [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-guvcview-based-on-core18/10851)
+* [x] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu/comments/bbaqyq/call_for_testing_the_unofficial_gtk_uvc_viewer/)
 
 ## Call for testing: The unofficial GTK+ UVC Viewer snap
 I would like to announce a call of testing for the core18 base guvcview snap.  GTK+ UVC Viewer is a simple v4l2 full-featured video grabber.

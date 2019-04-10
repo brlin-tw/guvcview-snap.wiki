@@ -9,7 +9,7 @@ I would like to announce a call of testing for the core18 base guvcview snap.  G
 
 ## How to install
     # Install the snap package
-    sudo snap install --channel=edge guvcview
+    sudo snap install --channel=beta guvcview
 
     # For capturing photo and video to `/mnt` or `/media`
     sudo snap connect guvcview:removable-media
